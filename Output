@@ -1,0 +1,87 @@
+            OUTPUT
+    
+    python embeddings.py
+
+Embeddings shape: (5, 384)
+
+Sentence: I love programming
+Vector dimensions: 384
+First five values: [-0.03617865 -0.01277371  0.00300632 -0.01690347  0.00948423]
+
+Sentence: I enjoy writing code
+Vector dimensions: 384
+First five values: [-0.06279905 -0.02288442 -0.01619452  0.0428266  -0.03258938]
+
+Sentence: Machine learning is interesting
+Vector dimensions: 384
+First five values: [-0.07253736 -0.09454747  0.09703182  0.02392951  0.01220357]
+
+Sentence: I like artificial intelligence
+Vector dimensions: 384
+First five values: [-0.05425102 -0.07620127  0.02600583 -0.01203248 -0.00521088]
+
+Sentence: I hate waiting
+Vector dimensions: 384
+First five values: [-0.09458166 -0.04179072  0.00392267 -0.02422689  0.08562119]
+
+
+
+    python similarity.py
+
+Similarity Matrix:
+
+1.0 0.715 0.442 0.516 
+0.715 1.0 0.319 0.371 
+0.442 0.319 1.0 0.101 
+0.516 0.371 0.101 1.0
+
+
+
+    python semantic_search.py
+
+Enter search query (exit to stop): How do I develop backend applications?
+
+Search Query: How do I develop backend applications?
+
+Top Results:
+
+Document: Spring Boot is used to build Java backend applications.
+Similarity: 0.4206
+
+Document: React is a JavaScript library for building user interfaces.
+Similarity: 0.3582
+
+Document: Java is a popular programming language.
+Similarity: 0.2371
+
+Enter search query (exit to stop): Explain neural networks.
+
+Search Query: Explain neural networks.
+
+Top Results:
+
+Document: Neural networks are inspired by the human brain.
+Similarity: 0.7166
+
+Document: Deep learning is a subset of machine learning.
+Similarity: 0.5337
+
+Document: Machine learning helps computers learn from data.
+Similarity: 0.475
+
+Enter search query (exit to stop): How can I store data in tables?
+
+Search Query: How can I store data in tables?
+
+Top Results:
+
+Document: SQL is used to manage relational databases.
+Similarity: 0.4093
+
+Document: Machine learning helps computers learn from data.
+Similarity: 0.1976
+
+Document: Deep learning is a subset of machine learning.
+Similarity: 0.0731
+
+Enter search query (exit to stop): exit

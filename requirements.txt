@@ -1,0 +1,3 @@
+Install Libraries:
+    python -m pip install sentence-transformers numpy scikit-learn
+    
